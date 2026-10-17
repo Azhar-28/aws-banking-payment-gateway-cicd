@@ -1,0 +1,13 @@
+# Git and IDE files
+.git
+.idea
+.vscode
+*.iml
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+target/
