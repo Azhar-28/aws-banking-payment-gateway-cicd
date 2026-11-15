@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ include "banking-payment-gateway.fullname" . }}
+  labels:
+    {{- include "banking-payment-gateway.labels" . | nindent 4 }}
+data:
+  SPRING_DATASOURCE_URL: {{ .Values.config.database.url | quote }}
+  APP_ENV: {{ .Values.config.appEnvironment | quote }}
+  LOG_LEVEL: {{ .Values.config.logLevel | quote }}
