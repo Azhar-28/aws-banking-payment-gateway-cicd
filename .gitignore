@@ -39,3 +39,14 @@ build/
 
 # Local Dockerfile backups
 *.bak
+
+
+# Kubernetes secrets
+**/banking-secret.yml
+**/banking-secret.yaml
+**/ecr-registry-secret.yml
+**/ecr-registry-secret.yaml
+
+# Additional local credentials
+*.pem
+*.key

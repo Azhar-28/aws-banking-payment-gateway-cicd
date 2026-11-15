@@ -9,7 +9,7 @@ COPY src ./src
 RUN mvn clean package -DskipTests
 
 # Stage 2: Run the application
-FROM eclipse-temurin:25-jre
+FROM eclipse-temurin:25.0.4.1_1-jre
 
 WORKDIR /app
 
